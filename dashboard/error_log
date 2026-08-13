@@ -1,0 +1,30 @@
+[18-Jun-2026 12:25:29 UTC] PHP Parse error:  syntax error, unexpected '=>' (T_DOUBLE_ARROW) in /home/firstoct/public_html/ife/emr/dashboard/view_bill.php on line 159
+[18-Jun-2026 12:25:41 UTC] PHP Parse error:  syntax error, unexpected '=>' (T_DOUBLE_ARROW) in /home/firstoct/public_html/ife/emr/dashboard/view_bill.php on line 159
+[18-Jun-2026 12:53:59 UTC] PHP Parse error:  syntax error, unexpected '=>' (T_DOUBLE_ARROW) in /home/firstoct/public_html/ife/emr/dashboard/view_bill.php on line 159
+[18-Jun-2026 12:58:08 UTC] PHP Parse error:  syntax error, unexpected '=>' (T_DOUBLE_ARROW) in /home/firstoct/public_html/ife/emr/dashboard/view_bill.php on line 159
+[27-Jun-2026 19:56:18 Africa/Lagos] PHP Notice:  Undefined variable: ID in /home/firstoct/public_html/ife/emr/dashboard/vital.php on line 140
+[27-Jun-2026 19:56:47 Africa/Lagos] PHP Notice:  Undefined index: fullname in /home/firstoct/public_html/ife/emr/dashboard/vital.php on line 88
+[27-Jun-2026 19:58:52 Africa/Lagos] PHP Notice:  Trying to access array offset on value of type null in /home/firstoct/public_html/ife/emr/dashboard/patprofile.php on line 460
+[27-Jun-2026 19:58:52 Africa/Lagos] PHP Notice:  Trying to access array offset on value of type null in /home/firstoct/public_html/ife/emr/dashboard/patprofile.php on line 469
+[27-Jun-2026 19:58:52 Africa/Lagos] PHP Notice:  Trying to access array offset on value of type null in /home/firstoct/public_html/ife/emr/dashboard/patprofile.php on line 478
+[27-Jun-2026 19:58:52 Africa/Lagos] PHP Notice:  Trying to access array offset on value of type null in /home/firstoct/public_html/ife/emr/dashboard/patprofile.php on line 487
+[27-Jun-2026 19:58:52 Africa/Lagos] PHP Notice:  Trying to access array offset on value of type null in /home/firstoct/public_html/ife/emr/dashboard/patprofile.php on line 496
+[27-Jun-2026 19:58:52 Africa/Lagos] PHP Notice:  Trying to access array offset on value of type null in /home/firstoct/public_html/ife/emr/dashboard/patprofile.php on line 505
+[27-Jun-2026 19:58:52 Africa/Lagos] PHP Notice:  Trying to access array offset on value of type null in /home/firstoct/public_html/ife/emr/dashboard/patprofile.php on line 514
+[27-Jun-2026 19:58:52 Africa/Lagos] PHP Notice:  Trying to access array offset on value of type null in /home/firstoct/public_html/ife/emr/dashboard/patprofile.php on line 526
+[27-Jun-2026 19:58:52 Africa/Lagos] PHP Notice:  Trying to access array offset on value of type null in /home/firstoct/public_html/ife/emr/dashboard/patprofile.php on line 539
+[27-Jun-2026 19:58:52 Africa/Lagos] PHP Notice:  Trying to access array offset on value of type null in /home/firstoct/public_html/ife/emr/dashboard/patprofile.php on line 552
+[27-Jun-2026 20:09:54 Africa/Lagos] PHP Notice:  Undefined variable: fullname in /home/firstoct/public_html/ife/emr/dashboard/vital.php on line 147
+[27-Jun-2026 20:12:20 Africa/Lagos] PHP Notice:  Undefined variable: fullname in /home/firstoct/public_html/ife/emr/dashboard/vital.php on line 147
+[27-Jun-2026 20:20:50 Africa/Lagos] PHP Notice:  Undefined variable: fullname in /home/firstoct/public_html/ife/emr/dashboard/vital.php on line 148
+[27-Jun-2026 20:23:33 Africa/Lagos] PHP Notice:  Undefined variable: fullname in /home/firstoct/public_html/ife/emr/dashboard/vital.php on line 148
+[27-Jun-2026 20:35:10 Africa/Lagos] PHP Notice:  Trying to access array offset on value of type null in /home/firstoct/public_html/ife/emr/dashboard/patprofile.php on line 460
+[27-Jun-2026 20:35:10 Africa/Lagos] PHP Notice:  Trying to access array offset on value of type null in /home/firstoct/public_html/ife/emr/dashboard/patprofile.php on line 469
+[27-Jun-2026 20:35:10 Africa/Lagos] PHP Notice:  Trying to access array offset on value of type null in /home/firstoct/public_html/ife/emr/dashboard/patprofile.php on line 478
+[27-Jun-2026 20:35:10 Africa/Lagos] PHP Notice:  Trying to access array offset on value of type null in /home/firstoct/public_html/ife/emr/dashboard/patprofile.php on line 487
+[27-Jun-2026 20:35:10 Africa/Lagos] PHP Notice:  Trying to access array offset on value of type null in /home/firstoct/public_html/ife/emr/dashboard/patprofile.php on line 496
+[27-Jun-2026 20:35:10 Africa/Lagos] PHP Notice:  Trying to access array offset on value of type null in /home/firstoct/public_html/ife/emr/dashboard/patprofile.php on line 505
+[27-Jun-2026 20:35:10 Africa/Lagos] PHP Notice:  Trying to access array offset on value of type null in /home/firstoct/public_html/ife/emr/dashboard/patprofile.php on line 514
+[27-Jun-2026 20:35:10 Africa/Lagos] PHP Notice:  Trying to access array offset on value of type null in /home/firstoct/public_html/ife/emr/dashboard/patprofile.php on line 526
+[27-Jun-2026 20:35:10 Africa/Lagos] PHP Notice:  Trying to access array offset on value of type null in /home/firstoct/public_html/ife/emr/dashboard/patprofile.php on line 539
+[27-Jun-2026 20:35:10 Africa/Lagos] PHP Notice:  Trying to access array offset on value of type null in /home/firstoct/public_html/ife/emr/dashboard/patprofile.php on line 552
